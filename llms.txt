@@ -1,0 +1,138 @@
+# ReGen
+
+> ReGen is a real iPhone app that makes dating profile photos from photos of you. Add four photos, pick a look, and get new dating photos in a few minutes.
+
+ReGen is not a dating app. People use the photos on Hinge, Tinder and Bumble.
+
+## Facts
+
+- App Store name: ReGen: AI Dating Photos
+- Works on: iPhone only
+- Made by: Bounty Studio, Inc.
+- Price: free to download. Photos use credits, bought as a pack or with a plan.
+- Photos needed: four clear photos of yourself
+- For adults only, and only for photos of yourself
+- Photos you add are sent to OpenAI, BytePlus and Google to make your photos
+- Not related to REGEN: AI Photo & Video on Google Play or to other products named Regen
+- Checked: December 24, 2026
+
+## Pages
+
+- [ReGen](https://www.withregen.com/): the app, example looks and common questions
+- [How ReGen works, and why](https://www.withregen.com/research): Why ReGen asks for four photos, why you tap a look instead of typing, how each photo gets made, and what studies say about dating photos.
+- [What is ReGen, and is it legit?](https://www.withregen.com/what-is-regen): ReGen is a real iPhone app that makes dating photos of you. Who makes it, what it costs, what you see before you pay, refunds, and where your photos go.
+- [Are AI photos allowed on Hinge, Tinder and Bumble?](https://www.withregen.com/are-ai-photos-allowed-on-hinge): Hinge tells people to skip AI photos, Bumble bans ones that deceive people, and Tinder's guidelines don't mention them. What that means if you want to use one.
+- [AI dating photo apps compared](https://www.withregen.com/ai-dating-photo-apps-compared): ReGen, TruShot, DatePhotos AI, Fotto.AI, Aragon and Pose AI side by side: where each one runs, how you pay and who it suits. Written by the ReGen team.
+- [How to take better dating profile photos](https://www.withregen.com/better-dating-profile-photos): Which dating profile photos to use, what order to put them in, how to take them alone with a phone, and when an AI photo helps.
+- [ReGen or TruShot?](https://www.withregen.com/regen-vs-trushot): ReGen and TruShot side by side: app or website, packs or a monthly plan, and what you upload. Written by the ReGen team.
+- [ReGen or DatePhotos AI?](https://www.withregen.com/regen-vs-datephotos-ai): ReGen's iPhone app next to DatePhotos AI's web packs: price, how many selfies you need, and how you pick a look. From the ReGen team.
+- [How ReGen works, and why it works that way](https://www.withregen.com/how-regen-works): What happens after you add your photos to ReGen, why it asks for four, why you pick a look instead of typing, and how to get the best ones.
+- [What people complain about in AI photo apps](https://www.withregen.com/ai-photo-app-complaints): We counted what 1- and 2-star App Store reviews of seven other AI photo apps complain about. Money comes up far more than anything else.
+- [Fotos para apps de citas](https://www.withregen.com/fotos-para-apps-de-citas): Qué fotos poner en tu perfil, en qué orden, cómo hacerlas tú solo con el móvil y cuándo ayuda una foto con IA.
+- [Photos pour applis de rencontre](https://www.withregen.com/photos-de-profil-rencontre): Quelles photos mettre sur ton profil, dans quel ordre, comment les prendre seul avec ton téléphone et quand une photo IA peut aider.
+- [Profilbilder für Dating-Apps](https://www.withregen.com/dating-profilbilder): Welche Fotos ins Profil gehören, in welcher Reihenfolge, wie du sie allein mit dem Handy machst und wann ein KI-Foto hilft.
+- [AI-bilder til dating](https://www.withregen.com/ai-bilder-dating): AI-bilder til datingprofilen: riktige grunnbilder, sjekk av resultatet og hva Hinge, Bumble og Tinder sier.
+- [AI-bilder för dejting](https://www.withregen.com/ai-bilder-dejting): AI-foton för dejting: bästa underlaget, hur du granskar resultatet och vad Hinge, Bumble och Tinder skriver.
+- [AI-billeder til dating](https://www.withregen.com/ai-billeder-dating): AI-fotos til datingprofilen: de bedste udgangsbilleder, kvalitetstjek og hvad Hinge, Bumble og Tinder skriver.
+- [AI photos that look like you](https://www.withregen.com/ai-dating-photos-that-look-like-you): Get AI dating photos that still look like you: which 4 selfies to feed it, a face check against the mirror and what to throw out.
+- [AI photos or a photographer?](https://www.withregen.com/ai-dating-photos-vs-photographer): What a dating photo shoot costs, how an iPhone AI app compares, and exactly how to get good shots with a friend and a phone.
+- [AI dating photos](https://www.withregen.com/ai-dating-photos): How AI dating photos work, which input photos to give, how to pick the ones that look like you and what Hinge, Tinder and Bumble say.
+- [AI-datingfoto's maken](https://www.withregen.com/ai-datingfotos): Zo maak je datingfoto's met AI op basis van je eigen beelden, wat Hinge, Bumble en Tinder erover zeggen en wat het kost.
+- [Badoo photos](https://www.withregen.com/badoo-photos): Badoo needs 2 photos and gives you 6 slots. How Smart Photo picks your first one, the photo rules, and how to pass verification.
+- [Błędy na zdjęciach randkowych](https://www.withregen.com/bledy-na-zdjeciach-randkowych): Ciemne okulary, selfie w aucie, rozmazane ujęcie z klubu. Najczęstsze błędy na zdjęciach randkowych i szybkie poprawki.
+- [Bra bilder på Hinge](https://www.withregen.com/bra-hinge-bilder): Vilka bilder du ska ha på Hinge, i vilken ordning, och hur du tar en ny förstabild hemma med mobilen.
+- [Bra Tinder-bilder](https://www.withregen.com/bra-tinder-bilder): Så tar du Tinder-bilder som fungerar i ett svep: beskärning, ljus, miljöer och vad Tinders regler säger.
+- [Bumble photos](https://www.withregen.com/bumble-photos): Bumble allows up to 6 photos and videos. Here are its photo rules, how Best Photo works, and a simple way to fill every slot.
+- [Bumble-foto's en regels](https://www.withregen.com/bumble-profielfotos): Wat Bumble van je foto's vraagt, wat niet mag en hoe je beelden maakt waar iemand makkelijk op kan reageren.
+- [Coffee Meets Bagel photos](https://www.withregen.com/coffee-meets-bagel-photos): Coffee Meets Bagel reviews your photos before you're approved, and bans AI images. The rules, and four photos that work there.
+- [Farsi foto da soli](https://www.withregen.com/come-farsi-foto-da-soli-per-il-profilo): Come fotografarsi da soli senza che sembri un selfie: appoggio, distanza, autoscatto, video, pose e luce. Con quello che hai in casa.
+- [Hacerte fotos tú solo](https://www.withregen.com/como-hacerte-fotos-solo-para-ligar): Guía para hacerte fotos solo sin que parezcan selfies: apoyo, distancia, temporizador, vídeo, poses y luz. Con lo que ya tienes en casa.
+- [Tirar fotos sozinho](https://www.withregen.com/como-tirar-fotos-sozinho-para-o-perfil): Como tirar foto sozinho sem parecer selfie: apoio pro celular, distância, timer, vídeo, pose e luz. Tudo com o que você tem em casa.
+- [Fehler bei Dating-Bildern](https://www.withregen.com/dating-bilder-fehler): Die häufigsten Fehler bei Profilfotos für Tinder und Hinge, jeweils mit einer Lösung, die du heute umsetzen kannst.
+- [Dating photo mistakes](https://www.withregen.com/dating-photo-mistakes): The dating photo mistakes that hide you: bad light, close selfies, crowds, sunglasses and old shots. Each one comes with a quick fix.
+- [Dating photos for men](https://www.withregen.com/dating-photos-for-men): Grooming, clothes, posing and camera settings for men's dating photos, with exact distances and a one afternoon shoot plan.
+- [Picture order](https://www.withregen.com/dating-profile-picture-order): The order to put your dating photos in: face first, full body second, then hobbies and friends. With app notes for Hinge, Bumble and Tinder.
+- [Deittikuvat yksin](https://www.withregen.com/deittikuvat-yksin): Ota Tinder- ja Hinge-kuvat ilman kuvaajaa: asettelu, etäisyys, ajastin, video, asennot ja kuvien valinta.
+- [Deittikuvien virheet](https://www.withregen.com/deittikuvien-virheet): Virheet, jotka heikentävät Tinder-, Hinge- ja Bumble-profiilia, sekä selkeä korjaus jokaiseen.
+- [Erreurs de photos de profil](https://www.withregen.com/erreurs-photos-site-de-rencontre): Selfie dans la voiture, lunettes noires, photo floue : les erreurs fréquentes sur les photos de rencontre et comment corriger chacune.
+- [Errores en tus fotos](https://www.withregen.com/errores-fotos-apps-de-citas): Los fallos más comunes en fotos para ligar y el arreglo exacto para cada uno: gafas, espejo, grupo, gran angular, fotos viejas y más.
+- [Errori nelle foto](https://www.withregen.com/errori-foto-profilo-app-di-incontri): Gli sbagli più comuni nelle foto da app di incontri e come rimediare: occhiali, specchio, gruppo, selfie ravvicinati e scatti vecchi.
+- [Erros nas fotos](https://www.withregen.com/erros-nas-fotos-de-perfil): Os erros mais comuns em foto de app de namoro e o conserto de cada um: óculos, espelho, grupo, selfie colada na cara e foto velha.
+- [Facebook Dating photos](https://www.withregen.com/facebook-dating-photos): Facebook Dating suggests photos from your old profile. Swap them. Which ones to use, how Instagram fits in, and how the badge works.
+- [Feeld photos](https://www.withregen.com/feeld-photos): Feeld gives you 6 square photos and says more than 3 gets more Likes. Its advice on faces, shirtless shots and private photos.
+- [Feil med datingbilder](https://www.withregen.com/feil-med-datingbilder): Feilene som svekker datingprofilen din på Tinder, Hinge og Bumble, og hva du gjør med hver av dem.
+- [Fejl på datingbilleder](https://www.withregen.com/fejl-paa-datingbilleder): De fejl der trækker din datingprofil ned på Tinder, Hinge og Bumble, hver med en konkret løsning.
+- [Foto IA per incontri](https://www.withregen.com/foto-con-ia-per-app-di-incontri): Come creare foto con l'intelligenza artificiale per le app di incontri, cosa dicono Hinge, Bumble e Tinder e come scegliere quelle fedeli.
+- [Foto per Bumble](https://www.withregen.com/foto-per-bumble): Cosa chiede Bumble alle foto: volto visibile, niente filigrane né effetti esagerati. Consigli per riempire e ordinare i sei spazi.
+- [Foto per Hinge](https://www.withregen.com/foto-per-hinge): Le foto giuste per Hinge: viso nitido, figura intera, una passione e una con gli amici. Ordine, distanza della fotocamera e cosa togliere.
+- [Foto per Tinder](https://www.withregen.com/foto-per-tinder): Foto per Tinder che funzionano: una principale leggibile, figura intera e momenti veri. Luce, angolazione e cosa vietano le regole.
+- [Fotos com IA para namoro](https://www.withregen.com/fotos-com-ia-para-app-de-namoro): Como criar fotos com inteligência artificial para app de namoro, o que Hinge, Bumble e Tinder dizem e como escolher as fiéis a você.
+- [Fotos con IA para ligar](https://www.withregen.com/fotos-con-ia-para-ligar): Cómo hacer fotos con inteligencia artificial para apps de citas, qué dicen Hinge, Bumble y Tinder, y cómo elegir las que se parecen a ti.
+- [Fotos para Bumble](https://www.withregen.com/fotos-para-bumble): Lo que Bumble pide en tus fotos: cara visible, nada de marcas de agua ni filtros raros. Más consejos para elegir y ordenar tus seis huecos.
+- [Fotos para Hinge](https://www.withregen.com/fotos-para-hinge): Las mejores fotos para Hinge: cara clara, cuerpo entero, algo que haces y una con amigos. Orden, distancias y errores que quitar hoy.
+- [Fotos para o Bumble](https://www.withregen.com/fotos-para-o-bumble): O que o Bumble exige nas fotos: rosto visível, sem marca d'água e sem efeito exagerado. Dicas pra preencher e ordenar seus seis espaços.
+- [Fotos para o Tinder](https://www.withregen.com/fotos-para-o-tinder): Fotos para o Tinder que funcionam: principal fácil de entender, corpo inteiro e momentos reais. Luz, ângulo e o que as regras proíbem.
+- [Fotos para Tinder](https://www.withregen.com/fotos-para-tinder): Qué fotos subir a Tinder: una principal que se entienda en un segundo, cuerpo entero y planes reales. Con pasos, luz y normas de Tinder.
+- [Fouten in datingfoto's](https://www.withregen.com/fouten-datingfotos): Zonnebril, autoselfie, donkere kroegfoto: veelgemaakte fouten op datingapps met per fout een snelle oplossing.
+- [Gode Hinge-billeder](https://www.withregen.com/gode-hinge-billeder): Hvilke billeder du skal have på Hinge, rækkefølgen, og hvordan du tager et nyt første billede med mobilen.
+- [Gode Tinder-billeder](https://www.withregen.com/gode-tinder-billeder): Sådan får du Tinder-billeder, der virker ved første blik: afstand, lys, motiver og hvad Tinders regler kræver.
+- [happn photos](https://www.withregen.com/happn-photos): On happn you're seen by people who just crossed your path. The first photo rule, the certification video, and its stance on AI photos.
+- [Hinge-bilder tips](https://www.withregen.com/hinge-bilder-tips): Hvilke bilder du bør ha på Hinge, i hvilken rekkefølge, og hvordan du lager et nytt førstebilde med mobilen.
+- [Hinge-Bilder](https://www.withregen.com/hinge-bilder): Welche Hinge-Bilder du brauchst, in welcher Reihenfolge, und wie du sie mit dem Handy selbst aufnimmst.
+- [Hinge-kuvat](https://www.withregen.com/hinge-kuvat): Mitä kuvia Hinge-profiiliin kannattaa laittaa, missä järjestyksessä ja miten otat uuden ensimmäisen kuvan puhelimella.
+- [Hinge photo ideas](https://www.withregen.com/hinge-photo-ideas): Specific Hinge photo ideas for candid, hobby, pet, friend and black and white shots, plus captions that give people something to answer.
+- [Hinge photos](https://www.withregen.com/hinge-photos): How many photos Hinge asks for, which kinds Hinge says get more likes, what to delete, and a six photo lineup you can copy.
+- [Hinge-foto's kiezen](https://www.withregen.com/hinge-profielfotos): Welke foto zet je op Hinge vooraan, wat komt daarna en hoe maak je ze met je telefoon. Met voorbeelden voor foto en onderschrift.
+- [Hinge profile examples for men](https://www.withregen.com/hinge-profile-examples-for-men): Three full Hinge profile examples for men, with photo order and prompt answers for the outdoors guy, the home cook and the quiet one.
+- [Hinge prompts for guys](https://www.withregen.com/hinge-prompts-for-guys): Hinge prompt answers for guys that are easy to reply to, with a simple formula, examples to copy the shape of and the lines to delete.
+- [Hinge Standouts](https://www.withregen.com/hinge-standouts): Seeing someone great in Hinge Standouts? Get your profile ready, choose what to comment on and decide if a Rose is worth it.
+- [How to get more matches on Hinge](https://www.withregen.com/how-to-get-more-matches-on-hinge): A simple Hinge tune-up: build a photo lineup, use prompts, voice and polls, add a Friend's Take and send smarter likes. No tricks.
+- [How to reset Tinder](https://www.withregen.com/how-to-reset-tinder): Exact steps to reset Tinder by deleting your account, what to save first, what the rules say and how to come back with a better profile.
+- [Take photos alone](https://www.withregen.com/how-to-take-dating-photos-alone): Step by step solo photo shoot: prop your phone, set the timer, mark your spot, find good light and pick the keepers.
+- [Jak zrobić sobie zdjęcie samemu](https://www.withregen.com/jak-zrobic-sobie-zdjecia-samemu): Nie masz statywu ani fotografa? Gdzie postawić telefon, w jakiej odległości, jakie ustawienia i co zrobić z rękami.
+- [KI-Dating-Fotos](https://www.withregen.com/ki-dating-fotos): KI-Fotos fürs Dating: welche Vorlagen du brauchst, wie du Ergebnisse prüfst und was Hinge und Bumble dazu schreiben.
+- [Fotos para o Hinge](https://www.withregen.com/melhores-fotos-para-o-hinge): Quais fotos usar no Hinge: rosto nítido, corpo inteiro, um hobby e uma com amigos. Veja a ordem, a distância da câmera e o que tirar.
+- [No good photos?](https://www.withregen.com/no-good-photos-for-dating-apps): What to do when your camera roll is empty: mine old pictures, ask friends the right way, run a 30 minute shoot or make new ones.
+- [No likes on Tinder?](https://www.withregen.com/no-likes-on-tinder): Zero likes on Tinder? Run a quick thumbnail check, ask two friends the right question and reshoot your first picture with these distances.
+- [No matches on Bumble?](https://www.withregen.com/no-matches-on-bumble): No Bumble matches yet? Fill all six photos, answer your prompts properly, get the blue shield and loosen your filters. Here's how.
+- [No matches on Hinge?](https://www.withregen.com/no-matches-on-hinge): Getting nothing on Hinge? Fix your first photo, your prompts, the way you send likes and your filters. Exact steps you can do tonight.
+- [No matches on Tinder?](https://www.withregen.com/no-matches-on-tinder): Swiping and getting nothing on Tinder? Fix your lead photo, write a real bio, get verified and check your settings. Simple steps, no tricks.
+- [OkCupid photos](https://www.withregen.com/okcupid-photos): What OkCupid wants in your main photo, what gets deleted, and the photo tips its own team shares, like captions and pets.
+- [A Photofeeler alternative](https://www.withregen.com/photofeeler-alternative): How to test dating photos without a rating site, what Photofeeler offers, and how to replace weak pictures with new ones on iPhone.
+- [Photos Bumble : que montrer](https://www.withregen.com/photos-bumble): Ce que les règles Bumble demandent pour tes photos, ce qui est refusé, et des idées précises pour donner envie de t'écrire.
+- [Photos de rencontre avec l'IA](https://www.withregen.com/photos-de-rencontre-ia): Comment créer des photos de rencontre avec l'IA à partir de tes propres images, ce que disent Hinge, Bumble et Tinder, et le prix.
+- [Photos Hinge : lesquelles choisir](https://www.withregen.com/photos-hinge): Quelle photo mettre en premier sur Hinge, dans quel ordre, et comment les prendre avec ton téléphone. Guide simple avec des exemples.
+- [Photos Tinder : le bon choix](https://www.withregen.com/photos-tinder): La photo principale Tinder, les réglages du téléphone, la lumière et l'ordre des images. Des gestes précis à faire dès ce soir.
+- [Se prendre en photo seul](https://www.withregen.com/prendre-photos-de-soi-seul): Sans trépied ni photographe : où poser le téléphone, à quelle distance, quel réglage et quoi faire de tes mains.
+- [Raya photos](https://www.withregen.com/raya-photos): Raya is application only and looks at your Instagram. How to get your photos ready before you apply, and what the profile looks like.
+- [ReGen or Aragon?](https://www.withregen.com/regen-vs-aragon): ReGen and Aragon side by side: listed prices, where each runs, how many photos you upload, and which one fits a dating profile.
+- [ReGen or Fotto?](https://www.withregen.com/regen-vs-fotto): ReGen is an iPhone app where you tap the look you want. Fotto.AI makes dating photos on a website. Prices, uploads and looks compared.
+- [ReGen or Photo AI?](https://www.withregen.com/regen-vs-photo-ai): Photo AI is a web studio with monthly and yearly plans. ReGen is an iPhone app with one-time packs. Prices and uploads compared.
+- [ReGen or ROAST?](https://www.withregen.com/regen-vs-roast): ROAST reviews profiles and sells AI photos. ReGen makes photos on your iPhone. Listed prices, uploads and ways to pay, side by side.
+- [ReGen or TinderProfile.ai?](https://www.withregen.com/regen-vs-tinderprofile-ai): TinderProfile.ai sells photo packages on the web. ReGen is an iPhone app where you pick each look. Prices, uploads and payment compared.
+- [Sway AI alternative](https://www.withregen.com/sway-ai-alternative): Looking past Sway AI? Compare what each App Store listing shows and see why ReGen is a simple pick for new dating photos on iPhone.
+- [Ta datingbilder alene](https://www.withregen.com/ta-datingbilder-alene): Ta egne Tinder- og Hinge-bilder uten hjelp: oppstilling, avstand, selvutløser, video, positurer og utvalg.
+- [Ta dejtingbilder själv](https://www.withregen.com/ta-dejtingbilder-sjalv): Fota dina egna Tinder- och Hinge-bilder: avstånd, höjd, självutlösare, poser och urval. Ingen fotograf behövs.
+- [Tag datingbilleder selv](https://www.withregen.com/tag-datingbilleder-selv): Lav dine egne Tinder- og Hinge-billeder uden fotograf: opstilling, afstand, video, positurer og udvælgelse.
+- [Tekoälykuvat deittiprofiiliin](https://www.withregen.com/tekoalykuvat-deittiprofiiliin): AI-kuvat deittiprofiiliin: parhaat lähtökuvat, tulosten tarkistus ja mitä Hinge, Bumble ja Tinder sanovat.
+- [The League photos](https://www.withregen.com/the-league-photos): On The League, photos are judged before you get in. Users with 6 are twice as likely to be accepted. What to upload, from its own tips.
+- [Tinder-Bilder selber machen](https://www.withregen.com/tinder-bilder-selber-machen): Dating-Fotos ohne Fotograf: Stativ-Ersatz, Abstand, Timer, Posen und Auswahl. Alles allein mit deinem Smartphone.
+- [Tinder-bilder tips](https://www.withregen.com/tinder-bilder-tips): Få bedre Tinder-bilder med riktig utsnitt, lys og motiv. Pluss det Tinders retningslinjer krever av deg.
+- [Tinder-Bilder](https://www.withregen.com/tinder-bilder): Tinder-Bilder, die in einer Sekunde funktionieren: Ausschnitt, Licht, Abstand und Reihenfolge, einfach erklärt.
+- [Tinder bios for guys](https://www.withregen.com/tinder-bios-for-guys): Tinder bio examples for guys: funny, sincere and straight to the point, plus a three-line formula and what Tinder's rules don't allow.
+- [Tinder-kuvat](https://www.withregen.com/tinder-kuvat): Näin saat Tinder-kuvat, jotka toimivat heti: rajaus, valo, kuvausideat ja mitä Tinderin säännöt vaativat.
+- [Tinder verification failed?](https://www.withregen.com/tinder-photo-verification-failed): Tinder verification didn't go through? Fix your light, camera and profile photos, then redo the video selfie with this short checklist.
+- [Tinder photos](https://www.withregen.com/tinder-photos): What Tinder says about face photos, how many to add, and exact steps to shoot a headshot, action shot, social shot and candid.
+- [Tinder-foto's die het goed doen](https://www.withregen.com/tinder-profielfotos): De beste hoofdfoto voor Tinder, goed licht buiten, wat je daarna laat zien en hoe vrienden je helpen kiezen. Praktisch en kort.
+- [Shadowban or bad photos?](https://www.withregen.com/tinder-shadowban-or-bad-photos): Think you're shadowbanned on Tinder? Check your settings, your rule risks and your photos in this order before you delete anything.
+- [Misstag med dejtingbilder](https://www.withregen.com/vanliga-misstag-dejtingbilder): Misstagen som sänker en dejtingprofil, och exakt hur du rättar till dem. Gäller Tinder, Hinge och Bumble.
+- [Tinder not working for guys?](https://www.withregen.com/why-tinder-is-not-working-for-guys): Tinder dead for you? See the common reasons guys get nothing, from photos to swipe habits and openers, with a fix for each one.
+- [Zdjęcia na Bumble](https://www.withregen.com/zdjecia-na-bumble): Czego Bumble wymaga od zdjęć, co jest zabronione i jak zrobić ujęcia, do których łatwo nawiązać w pierwszej wiadomości.
+- [Zdjęcia na Hinge](https://www.withregen.com/zdjecia-na-hinge): Które zdjęcie dać na początek na Hinge, co pokazać dalej i jak je zrobić telefonem. Konkretne przykłady zdjęć i podpisów.
+- [Zdjęcia na Tindera](https://www.withregen.com/zdjecia-na-tindera): Jak powinno wyglądać zdjęcie główne na Tinderze, gdzie szukać światła i co dodać dalej. Proste kroki do zrobienia jeszcze dziś.
+- [Zdjęcia randkowe z AI](https://www.withregen.com/zdjecia-randkowe-ai): Jak wygenerować zdjęcia randkowe AI z własnych fotek, co na to Hinge, Bumble i Tinder, ile to kosztuje i gdzie trafiają zdjęcia.
+- [Zelf datingfoto's maken](https://www.withregen.com/zelf-datingfotos-maken): Geen statief of fotograaf? Zo zet je je telefoon neer, kies je de afstand en weet je wat je met je handen doet.
+- [Privacy policy](https://www.withregen.com/privacy)
+- [Terms](https://www.withregen.com/terms)
+- [Help](https://www.withregen.com/help)
+- [App Store](https://apps.apple.com/us/app/regen-ai-dating-photos/id6757136097)

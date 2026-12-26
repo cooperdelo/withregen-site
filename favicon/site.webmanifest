@@ -1,0 +1,14 @@
+{
+  "name": "ReGen: AI Dating Photos",
+  "short_name": "ReGen",
+  "description": "iPhone app that turns your own photos into realistic dating profile photos.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0c0a0d",
+  "theme_color": "#140f1c",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
