@@ -101,6 +101,6 @@ const split=e=>{let n=0;const walk=x=>{[...x.childNodes].forEach(c=>{if(c.nodeTy
 const words=[...D.querySelectorAll('h1,h2,.sub,article>.answer,.lead')].filter(e=>!e.closest('footer'));words.forEach(split);
 const rise=[...D.querySelectorAll('.r,main .grid li,main .rows li,article>.pics,article>table,article>p:not(.answer),article>ul,article>ol,.card .qr,.card .d,footer .fg>div,details,article>section,.fine')].filter(e=>!words.includes(e)&&!e.closest('.hero .act'));
 rise.forEach(e=>{e.classList.add('r');if(!e.style.getPropertyValue('--n')){const p=e.parentElement,i=[...p.children].indexOf(e);if(e.matches('li,.fg>div'))e.style.setProperty('--n',i%4)}});
-const io=new IntersectionObserver(v=>v.forEach(x=>{if(x.isIntersecting||x.boundingClientRect.top<0){x.target.classList.add('go');io.unobserve(x.target)}}),{rootMargin:'0px 0px -9% 0px'});requestAnimationFrame(()=>requestAnimationFrame(()=>[...words,...rise].forEach(e=>io.observe(e))))})();
+const see=m=>new IntersectionObserver((v,io)=>v.forEach(x=>{if(x.isIntersecting||x.boundingClientRect.top<0){x.target.classList.add('go');io.unobserve(x.target)}}),{rootMargin:`0px 0px ${m}% 0px`}),near=see(14),text=see(-4);requestAnimationFrame(()=>requestAnimationFrame(()=>[...words,...rise].forEach(e=>(e.querySelector('img')?near:text).observe(e))))})();
 </script>
 </body></html>

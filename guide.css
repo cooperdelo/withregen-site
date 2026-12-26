@@ -71,6 +71,6 @@ footer h3{font-weight:400;font-size:15px;color:var(--mute);margin-bottom:6px}foo
 @media(max-width:699px) and (pointer:coarse){.card .d,.card .qr{display:none}.card .btn{display:inline-flex;margin-top:20px}}
 
 :root{--ease:cubic-bezier(.22,1,.36,1)}
-.wo{display:inline-block}.js .wo{opacity:0;filter:blur(8px);transform:translateY(.35em);transition:opacity .7s var(--ease),filter .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--n)*45ms)}.js .go .wo,.js .go.wd .wo{opacity:1;filter:none;transform:none}
+.wo{display:inline-block}.js .wo{opacity:0;filter:blur(8px);transform:translateY(.35em);transition:opacity .5s var(--ease),filter .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--n)*22ms)}.js .go .wo,.js .go.wd .wo{opacity:1;filter:none;transform:none}
 .js h1:not(.wd){opacity:0}
-.js .r{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--n,0)*70ms)}.js .r.go{opacity:1;transform:none}
+.js .r{opacity:0;transform:translateY(18px);transition:opacity .4s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--n,0)*25ms)}.js .r.go{opacity:1;transform:none}
