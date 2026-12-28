@@ -66,11 +66,12 @@ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%
 .trio .a{height:134cqh;left:calc(52% - 57cqh);top:22cqh;transform:rotate(-7deg);z-index:2}.trio .b{height:160cqh;left:52%;top:3cqh;transform:translateX(-50%);z-index:3}.trio .c{height:134cqh;left:calc(52% - 9cqh);top:22cqh;transform:rotate(7deg);z-index:1}
 footer.wrap{padding-top:clamp(36px,6svh,72px);padding-bottom:28px}.fg{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:24px clamp(32px,5vw,96px);align-items:start}
 footer .word{display:block;font:600 clamp(64px,min(10vw,18svh),150px)/.9 Figtree,FigH,FigR,FigA,sans-serif;letter-spacing:-.07em;text-decoration:none;margin-left:-.05em}footer .mot{margin-top:14px;font-size:17px;color:var(--mute)}
+footer .mail{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:18px;text-underline-offset:4px}.copied{position:fixed;left:50%;bottom:28px;z-index:99;transform:translateX(-50%);padding:13px 22px;border-radius:999px;background:#15131a;color:#fff;font:500 16px/1.2 Figtree,FigH,FigR,FigA,sans-serif;white-space:nowrap}
 footer h3{font-weight:400;font-size:15px;color:var(--mute);margin-bottom:6px}footer ul{list-style:none}footer li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:18px}footer li a:hover{text-decoration:underline}footer .copy{margin-top:clamp(20px,3svh,40px);padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
 @media(max-width:699px){footer.wrap{padding-bottom:96px}.card{display:block;height:auto;padding:28px 24px 0}.card h2{font-size:44px}.trio{height:min(78vw,330px);margin-top:26px}.trio .b{height:128cqh;left:50%}.trio .a{height:114cqh;left:calc(50% - 47cqh);top:20cqh}.trio .c{height:114cqh;left:calc(50% - 8cqh);top:20cqh}.fg{grid-template-columns:1fr 1fr}.fg>:first-child{grid-column:1/-1}}
 @media(max-width:699px) and (pointer:coarse){.card .d,.card .qr{display:none}.card .btn{display:inline-flex;margin-top:20px}}
 
 :root{--ease:cubic-bezier(.22,1,.36,1)}
 .wo{display:inline-block}.js .wo{opacity:0;filter:blur(8px);transform:translateY(.35em);transition:opacity .5s var(--ease),filter .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--n)*22ms)}.js .go .wo,.js .go.wd .wo{opacity:1;filter:none;transform:none}
-.js h1:not(.wd){opacity:0}
+.js h1:not(.wd){opacity:0}.js .rg-legal h1{opacity:1}
 .js .r{opacity:0;transform:translateY(18px);transition:opacity .4s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--n,0)*25ms)}.js .r.go{opacity:1;transform:none}
