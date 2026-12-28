@@ -1,6 +1,6 @@
 # ReGen
 
-> ReGen is a real iPhone app that makes dating profile photos from photos of you. Add four photos, pick a look, and get new dating photos in a few minutes.
+> ReGen is a real iPhone app that makes dating profile photos from photos of you. Add four photos, pick a template, and get new dating photos in a few minutes.
 
 ReGen is not a dating app. People use the photos on Hinge, Tinder and Bumble.
 
@@ -18,15 +18,15 @@ ReGen is not a dating app. People use the photos on Hinge, Tinder and Bumble.
 
 ## Pages
 
-- [ReGen](https://www.withregen.com/): the app, example looks and common questions
-- [How ReGen works, and why](https://www.withregen.com/research): Why ReGen asks for four photos, why you tap a look instead of typing, how each photo gets made, and what studies say about dating photos.
+- [ReGen](https://www.withregen.com/): the app, example templates and common questions
+- [How ReGen works, and why](https://www.withregen.com/research): Why ReGen asks for four photos, why you tap a template instead of typing, how each photo gets made, and what studies say about dating photos.
 - [What is ReGen, and is it legit?](https://www.withregen.com/what-is-regen): ReGen AI is a real iPhone app that makes dating photos of you. Who makes it, what it costs, what you see before you pay, refunds, and where your photos go.
 - [Are AI photos allowed on Hinge, Tinder and Bumble?](https://www.withregen.com/are-ai-photos-allowed-on-hinge): Hinge tells people to skip AI photos, Bumble bans ones that deceive people, and Tinder's guidelines don't mention them. What that means if you want to use one.
 - [AI dating photo apps compared](https://www.withregen.com/ai-dating-photo-apps-compared): ReGen, TruShot, DatePhotos AI, Fotto.AI, Aragon and Pose AI side by side: where each one runs, how you pay and who it suits. Written by the ReGen team.
 - [How to take better dating profile photos](https://www.withregen.com/better-dating-profile-photos): Which dating profile photos to use, what order to put them in, how to take them alone with a phone, and when an AI photo helps.
 - [ReGen or TruShot?](https://www.withregen.com/regen-vs-trushot): ReGen and TruShot side by side: app or website, packs or a monthly plan, and what you upload. Written by the ReGen team.
-- [ReGen or DatePhotos AI?](https://www.withregen.com/regen-vs-datephotos-ai): ReGen's iPhone app next to DatePhotos AI's web packs: price, how many selfies you need, and how you pick a look. From the ReGen team.
-- [How ReGen works, and why it works that way](https://www.withregen.com/how-regen-works): What happens after you add your photos to ReGen, why it asks for four, why you pick a look instead of typing, and how to get the best ones.
+- [ReGen or DatePhotos AI?](https://www.withregen.com/regen-vs-datephotos-ai): ReGen's iPhone app next to DatePhotos AI's web packs: price, how many selfies you need, and how you pick a template. From the ReGen team.
+- [How ReGen works, and why it works that way](https://www.withregen.com/how-regen-works): What happens after you add your photos to ReGen, why it asks for four, why you pick a template instead of typing, and how to get the best ones.
 - [What people complain about in AI photo apps](https://www.withregen.com/ai-photo-app-complaints): We counted what 1- and 2-star App Store reviews of seven other AI photo apps complain about. Money comes up far more than anything else.
 - [Fotos para apps de citas](https://www.withregen.com/fotos-para-apps-de-citas): Qué fotos poner en tu perfil, en qué orden, cómo hacerlas tú solo con el móvil y cuándo ayuda una foto con IA.
 - [Photos pour applis de rencontre](https://www.withregen.com/photos-de-profil-rencontre): Quelles photos mettre sur ton profil, dans quel ordre, comment les prendre seul avec ton téléphone et quand une photo IA peut aider.
@@ -106,10 +106,10 @@ ReGen is not a dating app. People use the photos on Hinge, Tinder and Bumble.
 - [Se prendre en photo seul](https://www.withregen.com/prendre-photos-de-soi-seul): Sans trépied ni photographe : où poser le téléphone, à quelle distance, quel réglage et quoi faire de tes mains.
 - [Raya photos](https://www.withregen.com/raya-photos): Raya is application only and looks at your Instagram. How to get your photos ready before you apply, and what the profile looks like.
 - [ReGen or Aragon?](https://www.withregen.com/regen-vs-aragon): ReGen and Aragon side by side: listed prices, where each runs, how many photos you upload, and which one fits a dating profile.
-- [ReGen or Fotto?](https://www.withregen.com/regen-vs-fotto): ReGen is an iPhone app where you tap the look you want. Fotto.AI makes dating photos on a website. Prices, uploads and looks compared.
+- [ReGen or Fotto?](https://www.withregen.com/regen-vs-fotto): ReGen is an iPhone app where you tap the template you want. Fotto.AI makes dating photos on a website. Prices, uploads and templates compared.
 - [ReGen or Photo AI?](https://www.withregen.com/regen-vs-photo-ai): Photo AI is a web studio with monthly and yearly plans. ReGen is an iPhone app with one-time packs. Prices and uploads compared.
 - [ReGen or ROAST?](https://www.withregen.com/regen-vs-roast): ROAST reviews profiles and sells AI photos. ReGen makes photos on your iPhone. Listed prices, uploads and ways to pay, side by side.
-- [ReGen or TinderProfile.ai?](https://www.withregen.com/regen-vs-tinderprofile-ai): TinderProfile.ai sells photo packages on the web. ReGen is an iPhone app where you pick each look. Prices, uploads and payment compared.
+- [ReGen or TinderProfile.ai?](https://www.withregen.com/regen-vs-tinderprofile-ai): TinderProfile.ai sells photo packages on the web. ReGen is an iPhone app where you pick each template. Prices, uploads and payment compared.
 - [Sway AI alternative](https://www.withregen.com/sway-ai-alternative): Looking past Sway AI? Compare what each App Store listing shows and see why ReGen is a simple pick for new dating photos on iPhone.
 - [Ta datingbilder alene](https://www.withregen.com/ta-datingbilder-alene): Ta egne Tinder- og Hinge-bilder uten hjelp: oppstilling, avstand, selvutløser, video, positurer og utvalg.
 - [Ta dejtingbilder själv](https://www.withregen.com/ta-dejtingbilder-sjalv): Fota dina egna Tinder- och Hinge-bilder: avstånd, höjd, självutlösare, poser och urval. Ingen fotograf behövs.
